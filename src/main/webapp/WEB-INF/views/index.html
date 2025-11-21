@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Song list</title>
+</head>
+<body>
+
+<a href="/songs/create">Create new</a>
+
+<table border="1" width="100%">
+    <tr>
+        <th>ID</th><th>Name</th><th>Artist</th><th>Genre</th><th>Actions</th>
+    </tr>
+
+    <tr th:each="s : ${songs}">
+        <td th:text="${s.id}"></td>
+        <td th:text="${s.name}"></td>
+        <td th:text="${s.artist}"></td>
+        <td th:text="${s.genre}"></td>
+        <td>
+            <a th:href="@{'/songs/view/' + ${s.id}}">Play</a> |
+            <a th:href="@{'/songs/edit/' + ${s.id}}">Edit</a> |
+            <a th:href="@{'/songs/delete/' + ${s.id}}">Delete</a>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>

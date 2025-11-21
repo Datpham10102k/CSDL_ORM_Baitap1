@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Create Song</title></head>
+<body>
+<form action="/songs/create" method="post" enctype="multipart/form-data">
+    Name: <input type="text" name="name"><br/>
+    Artist: <input type="text" name="artist"><br/>
+    Genre: <input type="text" name="genre"><br/>
+    File: <input type="file" name="file" accept="audio/*"><br/>
+    <button type="submit">Save</button>
+</form>
+<a href="/songs">Back</a>
+</body>
+</html>

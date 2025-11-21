@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Edit Song</title></head>
+<body>
+<form action="/songs/edit" method="post" enctype="multipart/form-data">
+    <input type="hidden" name="id" value="${song.id}">
+    Name: <input type="text" name="name" value="${song.name}"><br/>
+    Artist: <input type="text" name="artist" value="${song.artist}"><br/>
+    Genre: <input type="text" name="genre" value="${song.genre}"><br/>
+    New File (optional): <input type="file" name="file" accept="audio/*"><br/>
+    <button type="submit">Update</button>
+</form>
+<a href="/songs">Back</a>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Play Song</title></head>
+<body>
+<h2>${song.name} - ${song.artist}</h2>
+
+<audio controls>
+    <source src="/music/${song.filePath}" type="audio/mpeg">
+</audio>
+
+<br/>
+<a href="/songs">Back</a>
+</body>
+</html>
